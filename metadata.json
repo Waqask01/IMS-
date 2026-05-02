@@ -1,0 +1,6 @@
+{
+  "name": "StockMaster Pro",
+  "description": "Smart inventory management dashboard with low-stock detection and automated reorder suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
